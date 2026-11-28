@@ -1,0 +1,25 @@
+# Secrets & local environment
+.env
+.env.local
+.env.*.local
+**/.env
+**/.env.local
+**/.env.*.local
+
+# Dependencies & Next.js build output
+node_modules/
+**/node_modules/
+.next/
+**/.next/
+out/
+**/out/
+
+# Local SQLite database runtime files (auto-seeded on startup)
+vaniops/data/*.db
+vaniops/data/*.db-wal
+vaniops/data/*.db-shm
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
